@@ -1,5 +1,7 @@
-Welcome to the cookiecutter-django-bootstrap wiki!
+# Welcome to the cookiecutter-django-bootstrap!
+A cookiecutter "for perfectionists with deadline".
 
+## Reference material
 [[Inspiration resources for this template]]
 
 ## Featuring
