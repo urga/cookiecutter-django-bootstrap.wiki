@@ -5,7 +5,9 @@ A cookiecutter "for perfectionists with deadlines".
 - Django (latest LTS release)
 - Bower
 - Gulp
-- deployment
+- Docker on Google Compute Engine
+- Mandrill as external e-mail service
+- Whitenoise for static file serving
 
 ## Findings and remarks while developing the boilerplate:
 [[Remarks]]
