@@ -2,7 +2,10 @@
 A cookiecutter "for perfectionists with deadlines".
 
 ## Featuring
-- Django 1.8
+- Django (latest LTS release)
+- Bower
+- Gulp
+- deployment
 
 ## Findings and remarks while developing the boilerplate:
 [[Remarks]]
